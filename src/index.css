@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#020617] text-slate-100 antialiased selection:bg-blue-500/30;
+  }
+}
+
+@layer components {
+  .high-density-panel {
+    @apply bg-slate-900/40 backdrop-blur-md border border-slate-800 rounded-2xl;
+  }
+
+  .text-gradient {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500;
+  }
+
+  .nav-link {
+    @apply text-xs font-medium uppercase tracking-[0.2em] opacity-70 hover:opacity-100 hover:text-blue-400 transition-all duration-300;
+  }
+
+  .mono-label {
+    @apply text-[10px] text-slate-500 uppercase font-bold tracking-tighter;
+  }
+
+  .status-chip {
+    @apply px-3 py-1 text-[10px] font-mono rounded border;
+  }
+}
+
+@layer utilities {
+  .grid-pattern {
+    background-image: radial-gradient(#1e293b 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
